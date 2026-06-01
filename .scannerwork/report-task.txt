@@ -1,0 +1,6 @@
+projectKey=Leonardo_Sanchez_t8
+serverUrl=https://sonarqube.ingsoftware.lat
+serverVersion=26.5.0.122743
+dashboardUrl=https://sonarqube.ingsoftware.lat/dashboard?id=Leonardo_Sanchez_t8
+ceTaskId=4abbc34e-2f47-4a5a-8a5c-bf55bfc0cbdb
+ceTaskUrl=https://sonarqube.ingsoftware.lat/api/ce/task?id=4abbc34e-2f47-4a5a-8a5c-bf55bfc0cbdb

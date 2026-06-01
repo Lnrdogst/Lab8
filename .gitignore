@@ -4,3 +4,9 @@ __pycache__/
 .pytest_cache/
 coverage.xml
 .coverage
+.env
+sonar-scanner*/
+*.zip
+__pycache__/
+venv/
+coverage.xml
